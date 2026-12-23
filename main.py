@@ -2,8 +2,8 @@
 import os
 from pathlib import Path
 
-TITLE = "Three Flights With a Wedding Cake"
-ENTRY = "I stopped to help a stranger carry a wedding cake up three flights, and by the top we were both too invested to let me leave before the vows."
+TITLE = "Thirteen Minutes Rehearsing This Entrance"
+ENTRY = "Sorry — your 9:00 meeting started at 8:47 in my head, so I spent thirteen minutes rehearsing an entrance that wouldn't need this sentence."
 
 
 def main() -> None:
